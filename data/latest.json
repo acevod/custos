@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-11-28T16:29:18.276329+00:00",
+  "timestamp": "2026-11-29T00:55:59.318504+00:00",
   "schema_version": 2,
   "scores": {
     "NVDA": {
-      "score": 0.8989,
+      "score": 0.8961,
       "components_used": [
         "spread",
         "depth",
@@ -11,16 +11,16 @@
         "weekend"
       ],
       "components_raw": {
-        "spread": 0.9864,
+        "spread": 0.9459,
         "depth": 1.0,
-        "abnormal_movement": 0.932,
+        "abnormal_movement": 0.9692,
         "weekend": 0.6
       },
-      "timestamp": "2026-11-28T16:29:20.052217+00:00",
+      "timestamp": "2026-11-29T00:56:01.359548+00:00",
       "label": "healthy"
     },
     "TSLA": {
-      "score": 0.8968,
+      "score": 0.7111,
       "components_used": [
         "spread",
         "depth",
@@ -28,16 +28,16 @@
         "weekend"
       ],
       "components_raw": {
-        "spread": 0.99,
-        "depth": 0.9482,
-        "abnormal_movement": 0.971,
+        "spread": 0.9724,
+        "depth": 0.2168,
+        "abnormal_movement": 0.9809,
         "weekend": 0.6
       },
-      "timestamp": "2026-11-28T16:29:20.052393+00:00",
-      "label": "healthy"
+      "timestamp": "2026-11-29T00:56:01.359866+00:00",
+      "label": "watch"
     },
     "AAPL": {
-      "score": 0.8974,
+      "score": 0.9083,
       "components_used": [
         "spread",
         "depth",
@@ -47,14 +47,14 @@
       "components_raw": {
         "spread": 0.9609,
         "depth": 1.0,
-        "abnormal_movement": 0.9566,
+        "abnormal_movement": 1.0,
         "weekend": 0.6
       },
-      "timestamp": "2026-11-28T16:29:20.052551+00:00",
+      "timestamp": "2026-11-29T00:56:01.360144+00:00",
       "label": "healthy"
     },
     "AMZN": {
-      "score": 0.8883,
+      "score": 0.9042,
       "components_used": [
         "spread",
         "depth",
@@ -62,16 +62,16 @@
         "weekend"
       ],
       "components_raw": {
-        "spread": 0.9645,
+        "spread": 0.9567,
         "depth": 1.0,
-        "abnormal_movement": 0.9158,
+        "abnormal_movement": 0.9887,
         "weekend": 0.6
       },
-      "timestamp": "2026-11-28T16:29:20.052697+00:00",
+      "timestamp": "2026-11-29T00:56:01.360465+00:00",
       "label": "healthy"
     },
     "GOOGL": {
-      "score": 0.8452,
+      "score": 0.899,
       "components_used": [
         "spread",
         "depth",
@@ -79,16 +79,16 @@
         "weekend"
       ],
       "components_raw": {
-        "spread": 0.9818,
-        "depth": 0.7755,
-        "abnormal_movement": 0.9473,
+        "spread": 0.9709,
+        "depth": 1.0,
+        "abnormal_movement": 0.9509,
         "weekend": 0.6
       },
-      "timestamp": "2026-11-28T16:29:20.052857+00:00",
+      "timestamp": "2026-11-29T00:56:01.360765+00:00",
       "label": "healthy"
     },
     "SPY": {
-      "score": 0.7143,
+      "score": 0.7415,
       "components_used": [
         "spread",
         "depth",
@@ -96,16 +96,16 @@
         "weekend"
       ],
       "components_raw": {
-        "spread": 0.9409,
-        "depth": 0.3516,
-        "abnormal_movement": 0.8965,
+        "spread": 0.9327,
+        "depth": 0.4336,
+        "abnormal_movement": 0.933,
         "weekend": 0.6
       },
-      "timestamp": "2026-11-28T16:29:20.053021+00:00",
+      "timestamp": "2026-11-29T00:56:01.361052+00:00",
       "label": "watch"
     },
     "QQQ": {
-      "score": 0.7973,
+      "score": 0.8084,
       "components_used": [
         "spread",
         "depth",
@@ -113,30 +113,26 @@
         "weekend"
       ],
       "components_raw": {
-        "spread": 0.9629,
-        "depth": 0.6745,
-        "abnormal_movement": 0.8792,
+        "spread": 0.9398,
+        "depth": 0.684,
+        "abnormal_movement": 0.9417,
         "weekend": 0.6
       },
-      "timestamp": "2026-11-28T16:29:20.053169+00:00",
-      "label": "watch"
+      "timestamp": "2026-11-29T00:56:01.361325+00:00",
+      "label": "healthy"
     },
     "KO": {
-      "score": 0.7834,
+      "score": 0.65,
       "components_used": [
         "spread",
-        "depth",
-        "abnormal_movement",
         "weekend"
       ],
       "components_raw": {
         "spread": 0.6834,
-        "depth": 1.0,
-        "abnormal_movement": 0.8336,
         "weekend": 0.6
       },
-      "timestamp": "2026-11-28T16:29:20.053344+00:00",
-      "label": "watch"
+      "timestamp": "2026-11-29T00:56:01.361357+00:00",
+      "label": "no_fresh_signal"
     },
     "MCD": {
       "score": null,
@@ -229,98 +225,98 @@
   "baseline": {
     "NVDA": {
       "points": 42,
-      "span_hours": 357.6,
+      "span_hours": 360.4,
       "trend": [
-        null,
         0.8692,
         0.923,
         0.8714,
         0.9058,
-        0.8989
+        0.8989,
+        0.8961
       ]
     },
     "TSLA": {
       "points": 42,
-      "span_hours": 357.6,
+      "span_hours": 360.4,
       "trend": [
-        null,
         0.834,
         0.9128,
         0.8198,
         0.8946,
-        0.8968
+        0.8968,
+        0.7111
       ]
     },
     "AAPL": {
       "points": 42,
-      "span_hours": 357.6,
+      "span_hours": 360.4,
       "trend": [
-        null,
         0.8644,
         0.9488,
         0.9538,
         0.8888,
-        0.8974
+        0.8974,
+        0.9083
       ]
     },
     "AMZN": {
       "points": 42,
-      "span_hours": 357.6,
+      "span_hours": 360.4,
       "trend": [
-        null,
         0.8351,
         0.9112,
         0.8167,
         0.8734,
-        0.8883
+        0.8883,
+        0.9042
       ]
     },
     "GOOGL": {
       "points": 42,
-      "span_hours": 357.6,
+      "span_hours": 360.4,
       "trend": [
-        null,
         0.8623,
         0.9063,
         0.8411,
         0.8507,
-        0.8452
+        0.8452,
+        0.899
       ]
     },
     "SPY": {
       "points": 42,
-      "span_hours": 357.6,
+      "span_hours": 360.4,
       "trend": [
-        null,
         0.8504,
         0.9259,
         0.9469,
         0.7425,
-        0.7143
+        0.7143,
+        0.7415
       ]
     },
     "QQQ": {
       "points": 42,
-      "span_hours": 357.6,
+      "span_hours": 360.4,
       "trend": [
-        null,
         0.826,
         0.9345,
         0.9047,
         0.8242,
-        0.7973
+        0.7973,
+        0.8084
       ]
     },
     "KO": {
       "points": 42,
       "span_hours": 380.9,
       "trend": [
-        null,
         0.9251,
         0.7999,
         0.6325,
         0.8262,
-        0.7834
+        0.7834,
+        null
       ]
     },
     "MCD": {
@@ -328,8 +324,8 @@
       "span_hours": 516.7,
       "trend": [
         null,
-        null,
         0.8295,
+        null,
         null,
         null,
         null
@@ -340,8 +336,8 @@
       "span_hours": 516.7,
       "trend": [
         null,
-        null,
         0.9008,
+        null,
         null,
         null,
         null
@@ -351,9 +347,9 @@
   "portfolio_summary": {
     "total_usdt_cash": 0.0,
     "total_held_cost_basis_usd": 3000.0,
-    "total_held_market_value_usd": 2870.64,
+    "total_held_market_value_usd": 2872.86,
     "total_portfolio_value_cost_basis_usd": 3000.0,
-    "total_portfolio_value_market_usd": 2870.64,
+    "total_portfolio_value_market_usd": 2872.86,
     "valuation_status": "stale",
     "held_stocks": [
       "NVDA",
@@ -377,13 +373,13 @@
   },
   "events_this_run": [
     {
-      "event_id": "eval_SPY_20261128T162918276329",
-      "timestamp": "2026-11-28T16:29:18.276329+00:00",
+      "event_id": "eval_KO_20261129T005559318504",
+      "timestamp": "2026-11-29T00:55:59.318504+00:00",
       "type": "sell_hold_evaluation",
-      "instrument": "SPY",
-      "action_taken": "HOLD (blocked by hard rule - score 0.7143 >= SELL_CEILING 0.5; LLM not consulted)",
-      "score": 0.7143,
-      "score_label": "watch",
+      "instrument": "KO",
+      "action_taken": "HOLD (warming up - only 2/4 components available, need 4)",
+      "score": 0.65,
+      "score_label": "no_fresh_signal",
       "llm_reasoning": null,
       "llm_provider_used": null,
       "llm_attempts": []
