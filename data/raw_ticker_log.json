@@ -1,98 +1,5 @@
 [
   {
-    "timestamp": "2026-11-21T21:19:33.614027+00:00",
-    "tickers": {
-      "NVDA": {
-        "ts": "1795295972599",
-        "lastPrice": "131.07",
-        "ask1Price": "131.12",
-        "bid1Price": "131.03",
-        "bid1Size": "40.7173",
-        "ask1Size": "308.0014",
-        "volume24h": "6008.4687",
-        "turnover24h": "783354.8176",
-        "platformTurnover24h": "14824919.6498"
-      },
-      "TSLA": {
-        "ts": "1795295972242",
-        "lastPrice": "354.91",
-        "ask1Price": "355.1",
-        "bid1Price": "354.78",
-        "bid1Size": "4.2329",
-        "ask1Size": "24.82",
-        "volume24h": "499.5845",
-        "turnover24h": "176929.3405",
-        "platformTurnover24h": "2308189.0789"
-      },
-      "AAPL": {
-        "ts": "1795295972852",
-        "lastPrice": "349.64",
-        "ask1Price": "349.94",
-        "bid1Price": "349.64",
-        "bid1Size": "0.0075",
-        "ask1Size": "0.9156",
-        "volume24h": "104.293",
-        "turnover24h": "36389.8844",
-        "platformTurnover24h": "199335.7728"
-      },
-      "AMZN": {
-        "ts": "1795295973137",
-        "lastPrice": "254.71",
-        "ask1Price": "254.82",
-        "bid1Price": "254.7",
-        "bid1Size": "0.9216",
-        "ask1Size": "1.0656",
-        "volume24h": "288.6069",
-        "turnover24h": "73362.9265",
-        "platformTurnover24h": "619774.8101"
-      },
-      "GOOGL": {
-        "ts": "1795295973471",
-        "lastPrice": "273.55",
-        "ask1Price": "273.78",
-        "bid1Price": "273.49",
-        "bid1Size": "4.1464",
-        "ask1Size": "39.744",
-        "volume24h": "1068.1525",
-        "turnover24h": "290901.1078",
-        "platformTurnover24h": "2524324.812"
-      },
-      "SPY": {
-        "ts": "1795295973471",
-        "lastPrice": "701.1",
-        "ask1Price": "701.3",
-        "bid1Price": "700.43",
-        "bid1Size": "15.3161",
-        "ask1Size": "92.76",
-        "volume24h": "612.223",
-        "turnover24h": "428106.9014",
-        "platformTurnover24h": "2032637.8365"
-      },
-      "QQQ": {
-        "ts": "1795295972852",
-        "lastPrice": "623.29",
-        "ask1Price": "623.29",
-        "bid1Price": "622.71",
-        "bid1Size": "19.4432",
-        "ask1Size": "23.68",
-        "volume24h": "520.554",
-        "turnover24h": "323941.6866",
-        "platformTurnover24h": "2913944.5528"
-      },
-      "KO": {
-        "ts": "1795295973771",
-        "lastPrice": "97.16",
-        "ask1Price": "97.16",
-        "bid1Price": "96.89",
-        "bid1Size": "3.0198",
-        "ask1Size": "2.1755",
-        "volume24h": "20529697.5211",
-        "turnover24h": "1995071762.8186",
-        "platformTurnover24h": "1253.8174"
-      }
-    }
-  },
-  {
     "timestamp": "2026-11-22T04:03:30.055504+00:00",
     "tickers": {
       "NVDA": {
@@ -3138,6 +3045,99 @@
         "volume24h": "0.1034",
         "turnover24h": "9.9296",
         "platformTurnover24h": "1433.397"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-06T01:20:59.013944+00:00",
+    "tickers": {
+      "NVDA": {
+        "ts": "1796520057714",
+        "lastPrice": "134.13",
+        "ask1Price": "134.19",
+        "bid1Price": "134.13",
+        "bid1Size": "0.0048",
+        "ask1Size": "22.3563",
+        "volume24h": "22651.3604",
+        "turnover24h": "3013844.9146",
+        "platformTurnover24h": "12003027.6558"
+      },
+      "TSLA": {
+        "ts": "1796520058612",
+        "lastPrice": "408.78",
+        "ask1Price": "408.84",
+        "bid1Price": "408.73",
+        "bid1Size": "1.275",
+        "ask1Size": "13.488",
+        "volume24h": "1583.0195",
+        "turnover24h": "644642.8472",
+        "platformTurnover24h": "2741088.7849"
+      },
+      "AAPL": {
+        "ts": "1796520058329",
+        "lastPrice": "346.18",
+        "ask1Price": "346.4",
+        "bid1Price": "345.72",
+        "bid1Size": "1",
+        "ask1Size": "4.9744",
+        "volume24h": "80.2438",
+        "turnover24h": "27888.9079",
+        "platformTurnover24h": "126213.5912"
+      },
+      "AMZN": {
+        "ts": "1796520058613",
+        "lastPrice": "252.64",
+        "ask1Price": "252.71",
+        "bid1Price": "252.46",
+        "bid1Size": "2.0628",
+        "ask1Size": "2.0006",
+        "volume24h": "241.0539",
+        "turnover24h": "60746.429",
+        "platformTurnover24h": "216769.8312"
+      },
+      "GOOGL": {
+        "ts": "1796520058613",
+        "lastPrice": "282.02",
+        "ask1Price": "282.02",
+        "bid1Price": "281.92",
+        "bid1Size": "1.8488",
+        "ask1Size": "0.0022",
+        "volume24h": "1936.5449",
+        "turnover24h": "544171.9359",
+        "platformTurnover24h": "2019825.1836"
+      },
+      "SPY": {
+        "ts": "1796520058933",
+        "lastPrice": "725.91",
+        "ask1Price": "725.96",
+        "bid1Price": "725.77",
+        "bid1Size": "2.679",
+        "ask1Size": "24.525",
+        "volume24h": "446.4681",
+        "turnover24h": "323859.4142",
+        "platformTurnover24h": "1296084.5893"
+      },
+      "QQQ": {
+        "ts": "1796520059220",
+        "lastPrice": "652.22",
+        "ask1Price": "652.47",
+        "bid1Price": "651.92",
+        "bid1Size": "0.7994",
+        "ask1Size": "24.075",
+        "volume24h": "1140.7847",
+        "turnover24h": "742630.7557",
+        "platformTurnover24h": "2631936.2337"
+      },
+      "KO": {
+        "ts": "1796520059224",
+        "lastPrice": "96.03",
+        "ask1Price": "96.03",
+        "bid1Price": "95.82",
+        "bid1Size": "8.9717",
+        "ask1Size": "6.009",
+        "volume24h": "0.1034",
+        "turnover24h": "9.9296",
+        "platformTurnover24h": "1402.0659"
       }
     }
   }
