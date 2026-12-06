@@ -1,5 +1,41 @@
 [
   {
+    "event_id": "eval_AAPL_20261206T223116662667",
+    "timestamp": "2026-12-06T22:31:16.662667+00:00",
+    "type": "sell_hold_evaluation",
+    "instrument": "AAPL",
+    "action_taken": "HOLD (blocked by hard rule - score 0.7933 >= SELL_CEILING 0.5; LLM not consulted)",
+    "score": 0.7933,
+    "score_label": "watch",
+    "llm_reasoning": null,
+    "llm_provider_used": null,
+    "llm_attempts": []
+  },
+  {
+    "event_id": "eval_PYPL_20261206T223116662667",
+    "timestamp": "2026-12-06T22:31:16.662667+00:00",
+    "type": "evaluation_skipped",
+    "instrument": "PYPL",
+    "action_taken": "SKIPPED (market data unavailable - fetch status: error)",
+    "score": null,
+    "score_label": "unknown",
+    "llm_reasoning": null,
+    "llm_provider_used": null,
+    "llm_attempts": []
+  },
+  {
+    "event_id": "eval_MCD_20261206T223116662667",
+    "timestamp": "2026-12-06T22:31:16.662667+00:00",
+    "type": "evaluation_skipped",
+    "instrument": "MCD",
+    "action_taken": "SKIPPED (market data unavailable - fetch status: error)",
+    "score": null,
+    "score_label": "unknown",
+    "llm_reasoning": null,
+    "llm_provider_used": null,
+    "llm_attempts": []
+  },
+  {
     "event_id": "eval_GOOGL_20261206T124507458314",
     "timestamp": "2026-12-06T12:45:07.458314+00:00",
     "type": "sell_hold_evaluation",
@@ -199,42 +235,6 @@
     "action_taken": "HOLD (warming up - only 3/4 components available, need 4)",
     "score": 0.6167,
     "score_label": "warming_up",
-    "llm_reasoning": null,
-    "llm_provider_used": null,
-    "llm_attempts": []
-  },
-  {
-    "event_id": "eval_MCD_20261130T203823281289",
-    "timestamp": "2026-11-30T20:38:23.281289+00:00",
-    "type": "sell_hold_evaluation",
-    "instrument": "MCD",
-    "action_taken": "HOLD (warming up - only 3/4 components available, need 4)",
-    "score": 0.99,
-    "score_label": "warming_up",
-    "llm_reasoning": null,
-    "llm_provider_used": null,
-    "llm_attempts": []
-  },
-  {
-    "event_id": "eval_AAPL_20261130T050852109378",
-    "timestamp": "2026-11-30T05:08:52.109378+00:00",
-    "type": "sell_hold_evaluation",
-    "instrument": "AAPL",
-    "action_taken": "HOLD (blocked by hard rule - score 0.7521 >= SELL_CEILING 0.5; LLM not consulted)",
-    "score": 0.7521,
-    "score_label": "watch",
-    "llm_reasoning": null,
-    "llm_provider_used": null,
-    "llm_attempts": []
-  },
-  {
-    "event_id": "eval_TSLA_20261129T222152817480",
-    "timestamp": "2026-11-29T22:21:52.817480+00:00",
-    "type": "sell_hold_evaluation",
-    "instrument": "TSLA",
-    "action_taken": "HOLD (blocked by hard rule - score 0.7533 >= SELL_CEILING 0.5; LLM not consulted)",
-    "score": 0.7533,
-    "score_label": "watch",
     "llm_reasoning": null,
     "llm_provider_used": null,
     "llm_attempts": []
