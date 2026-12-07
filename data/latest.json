@@ -1,171 +1,155 @@
 {
-  "timestamp": "2026-12-07T05:13:34.423721+00:00",
+  "timestamp": "2026-12-07T21:11:00.267016+00:00",
   "schema_version": 2,
   "scores": {
     "NVDA": {
-      "score": 0.8529,
+      "score": 0.9375,
       "components_used": [
         "spread",
         "depth",
-        "abnormal_movement",
         "weekend"
       ],
       "components_raw": {
-        "spread": 0.956,
+        "spread": 0.977,
         "depth": 1.0,
-        "abnormal_movement": 0.6246,
         "weekend": 0.8
       },
-      "timestamp": "2026-12-07T05:13:35.727973+00:00",
-      "label": "healthy"
+      "timestamp": "2026-12-07T21:11:02.587077+00:00",
+      "label": "warming_up"
     },
     "TSLA": {
-      "score": 0.6668,
+      "score": 0.7342,
       "components_used": [
         "spread",
         "depth",
-        "abnormal_movement",
         "weekend"
       ],
       "components_raw": {
-        "spread": 0.9269,
-        "depth": 0.1824,
-        "abnormal_movement": 0.7324,
+        "spread": 0.8882,
+        "depth": 0.4969,
         "weekend": 0.8
       },
-      "timestamp": "2026-12-07T05:13:35.728161+00:00",
-      "label": "watch"
+      "timestamp": "2026-12-07T21:11:02.587208+00:00",
+      "label": "warming_up"
     },
     "AAPL": {
-      "score": 0.7469,
+      "score": 0.7141,
       "components_used": [
         "spread",
         "depth",
-        "abnormal_movement",
         "weekend"
       ],
       "components_raw": {
-        "spread": 0.9768,
+        "spread": 0.9742,
         "depth": 0.3333,
-        "abnormal_movement": 0.8421,
         "weekend": 0.8
       },
-      "timestamp": "2026-12-07T05:13:35.728346+00:00",
-      "label": "watch"
+      "timestamp": "2026-12-07T21:11:02.587332+00:00",
+      "label": "warming_up"
     },
     "AMZN": {
-      "score": 0.9193,
+      "score": 0.8282,
       "components_used": [
         "spread",
         "depth",
-        "abnormal_movement",
         "weekend"
       ],
       "components_raw": {
-        "spread": 0.933,
-        "depth": 1.0,
-        "abnormal_movement": 0.9177,
+        "spread": 0.8161,
+        "depth": 0.8653,
         "weekend": 0.8
       },
-      "timestamp": "2026-12-07T05:13:35.728519+00:00",
-      "label": "healthy"
+      "timestamp": "2026-12-07T21:11:02.587455+00:00",
+      "label": "warming_up"
     },
     "GOOGL": {
-      "score": 0.8257,
+      "score": 0.9092,
       "components_used": [
         "spread",
         "depth",
-        "abnormal_movement",
         "weekend"
       ],
       "components_raw": {
-        "spread": 0.6328,
+        "spread": 0.9063,
         "depth": 1.0,
-        "abnormal_movement": 0.9035,
         "weekend": 0.8
       },
-      "timestamp": "2026-12-07T05:13:35.728714+00:00",
-      "label": "healthy"
+      "timestamp": "2026-12-07T21:11:02.587573+00:00",
+      "label": "warming_up"
     },
     "SPY": {
-      "score": 0.7447,
+      "score": 0.9439,
       "components_used": [
         "spread",
         "depth",
-        "abnormal_movement",
         "weekend"
       ],
       "components_raw": {
-        "spread": 0.4875,
+        "spread": 0.9931,
         "depth": 1.0,
-        "abnormal_movement": 0.7536,
         "weekend": 0.8
       },
-      "timestamp": "2026-12-07T05:13:35.728887+00:00",
-      "label": "watch"
+      "timestamp": "2026-12-07T21:11:02.587688+00:00",
+      "label": "warming_up"
     },
     "QQQ": {
-      "score": 0.8563,
+      "score": 0.9435,
       "components_used": [
         "spread",
         "depth",
-        "abnormal_movement",
         "weekend"
       ],
       "components_raw": {
-        "spread": 0.8741,
+        "spread": 0.9922,
         "depth": 1.0,
-        "abnormal_movement": 0.7363,
         "weekend": 0.8
       },
-      "timestamp": "2026-12-07T05:13:35.729054+00:00",
-      "label": "healthy"
+      "timestamp": "2026-12-07T21:11:02.587806+00:00",
+      "label": "warming_up"
     },
     "KO": {
-      "score": 0.8789,
+      "score": 0.8637,
       "components_used": [
         "spread",
         "depth",
-        "abnormal_movement",
         "weekend"
       ],
       "components_raw": {
-        "spread": 0.8957,
+        "spread": 0.7925,
         "depth": 1.0,
-        "abnormal_movement": 0.8009,
         "weekend": 0.8
       },
-      "timestamp": "2026-12-07T05:13:35.729252+00:00",
-      "label": "healthy"
+      "timestamp": "2026-12-07T21:11:02.587961+00:00",
+      "label": "warming_up"
     },
     "MCD": {
-      "score": 0.8708,
+      "score": 0.7975,
       "components_used": [
         "spread",
         "depth",
         "weekend"
       ],
       "components_raw": {
-        "spread": 0.8103,
+        "spread": 0.627,
         "depth": 1.0,
         "weekend": 0.8
       },
-      "timestamp": "2026-12-07T05:13:35.729348+00:00",
+      "timestamp": "2026-12-07T21:11:02.588087+00:00",
       "label": "warming_up"
     },
     "PYPL": {
-      "score": 0.8279,
+      "score": 0.8012,
       "components_used": [
         "spread",
         "depth",
         "weekend"
       ],
       "components_raw": {
-        "spread": 0.7031,
+        "spread": 0.6364,
         "depth": 1.0,
         "weekend": 0.8
       },
-      "timestamp": "2026-12-07T05:13:35.729439+00:00",
+      "timestamp": "2026-12-07T21:11:02.588205+00:00",
       "label": "warming_up"
     }
   },
@@ -247,103 +231,103 @@
   "baseline": {
     "NVDA": {
       "points": 42,
-      "span_hours": 438.5,
+      "span_hours": 448.1,
       "trend": [
-        0.8197,
         0.8522,
         0.8486,
         0.874,
         0.8226,
-        0.8529
+        0.8529,
+        null
       ]
     },
     "TSLA": {
       "points": 42,
-      "span_hours": 438.5,
+      "span_hours": 448.1,
       "trend": [
-        0.8888,
         0.8487,
         0.8513,
         0.8793,
         0.8435,
-        0.6668
+        0.6668,
+        null
       ]
     },
     "AAPL": {
       "points": 42,
-      "span_hours": 438.5,
+      "span_hours": 448.1,
       "trend": [
-        0.8235,
         0.7986,
         0.8535,
         0.8514,
         0.7933,
-        0.7469
+        0.7469,
+        null
       ]
     },
     "AMZN": {
       "points": 42,
-      "span_hours": 438.5,
+      "span_hours": 448.1,
       "trend": [
-        0.8865,
         0.8578,
         0.8479,
         0.878,
         0.881,
-        0.9193
+        0.9193,
+        null
       ]
     },
     "GOOGL": {
       "points": 42,
-      "span_hours": 438.5,
+      "span_hours": 448.1,
       "trend": [
-        0.8466,
         0.7413,
         0.7065,
         0.7552,
         0.8031,
-        0.8257
+        0.8257,
+        null
       ]
     },
     "SPY": {
       "points": 42,
-      "span_hours": 438.5,
+      "span_hours": 448.1,
       "trend": [
-        0.8984,
         0.8579,
         0.8801,
         0.8909,
         0.8914,
-        0.7447
+        0.7447,
+        null
       ]
     },
     "QQQ": {
       "points": 42,
-      "span_hours": 438.5,
+      "span_hours": 448.1,
       "trend": [
-        0.875,
         0.849,
         0.8482,
         0.8925,
         0.8859,
-        0.8563
+        0.8563,
+        null
       ]
     },
     "KO": {
       "points": 42,
-      "span_hours": 479.5,
+      "span_hours": 484.0,
       "trend": [
-        0.7618,
         0.8321,
         null,
         null,
         0.8324,
-        0.8789
+        0.8789,
+        null
       ]
     },
     "MCD": {
       "points": 42,
-      "span_hours": 637.3,
+      "span_hours": 647.6,
       "trend": [
         null,
         null,
@@ -355,7 +339,7 @@
     },
     "PYPL": {
       "points": 42,
-      "span_hours": 637.3,
+      "span_hours": 647.6,
       "trend": [
         null,
         null,
@@ -369,9 +353,9 @@
   "portfolio_summary": {
     "total_usdt_cash": 0.0,
     "total_held_cost_basis_usd": 3000.0,
-    "total_held_market_value_usd": 2925.58,
+    "total_held_market_value_usd": 2888.03,
     "total_portfolio_value_cost_basis_usd": 3000.0,
-    "total_portfolio_value_market_usd": 2925.58,
+    "total_portfolio_value_market_usd": 2888.03,
     "valuation_status": "live",
     "held_stocks": [
       "NVDA",
@@ -395,13 +379,13 @@
   },
   "events_this_run": [
     {
-      "event_id": "eval_TSLA_20261207T051334423721",
-      "timestamp": "2026-12-07T05:13:34.423721+00:00",
+      "event_id": "eval_AAPL_20261207T211100267016",
+      "timestamp": "2026-12-07T21:11:00.267016+00:00",
       "type": "sell_hold_evaluation",
-      "instrument": "TSLA",
-      "action_taken": "HOLD (blocked by hard rule - score 0.6668 >= SELL_CEILING 0.5; LLM not consulted)",
-      "score": 0.6668,
-      "score_label": "watch",
+      "instrument": "AAPL",
+      "action_taken": "HOLD (warming up - only 3/4 components available, need 4)",
+      "score": 0.7141,
+      "score_label": "warming_up",
       "llm_reasoning": null,
       "llm_provider_used": null,
       "llm_attempts": []

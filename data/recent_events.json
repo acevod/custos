@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "eval_AAPL_20261207T211100267016",
+    "timestamp": "2026-12-07T21:11:00.267016+00:00",
+    "type": "sell_hold_evaluation",
+    "instrument": "AAPL",
+    "action_taken": "HOLD (warming up - only 3/4 components available, need 4)",
+    "score": 0.7141,
+    "score_label": "warming_up",
+    "llm_reasoning": null,
+    "llm_provider_used": null,
+    "llm_attempts": []
+  },
+  {
     "event_id": "eval_TSLA_20261207T051334423721",
     "timestamp": "2026-12-07T05:13:34.423721+00:00",
     "type": "sell_hold_evaluation",
@@ -222,18 +234,6 @@
     "instrument": "QQQ",
     "action_taken": "HOLD (warming up - only 3/4 components available, need 4)",
     "score": 0.7655,
-    "score_label": "warming_up",
-    "llm_reasoning": null,
-    "llm_provider_used": null,
-    "llm_attempts": []
-  },
-  {
-    "event_id": "eval_PYPL_20261202T132335063139",
-    "timestamp": "2026-12-02T13:23:35.063139+00:00",
-    "type": "sell_hold_evaluation",
-    "instrument": "PYPL",
-    "action_taken": "HOLD (warming up - only 3/4 components available, need 4)",
-    "score": 0.5399,
     "score_label": "warming_up",
     "llm_reasoning": null,
     "llm_provider_used": null,
