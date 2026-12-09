@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "eval_KO_20261209T083518374374",
+    "timestamp": "2026-12-09T08:35:18.374374+00:00",
+    "type": "sell_hold_evaluation",
+    "instrument": "KO",
+    "action_taken": "HOLD (blocked by hard rule - score 0.7216 >= SELL_CEILING 0.5; LLM not consulted)",
+    "score": 0.7216,
+    "score_label": "watch",
+    "llm_reasoning": null,
+    "llm_provider_used": null,
+    "llm_attempts": []
+  },
+  {
     "event_id": "eval_KO_20261208T224805023754",
     "timestamp": "2026-12-08T22:48:05.023754+00:00",
     "type": "sell_hold_evaluation",
@@ -223,18 +235,6 @@
     "action_taken": "SKIPPED (market data unavailable - fetch status: error)",
     "score": null,
     "score_label": "unknown",
-    "llm_reasoning": null,
-    "llm_provider_used": null,
-    "llm_attempts": []
-  },
-  {
-    "event_id": "eval_PYPL_20261204T200455197567",
-    "timestamp": "2026-12-04T20:04:55.197567+00:00",
-    "type": "sell_hold_evaluation",
-    "instrument": "PYPL",
-    "action_taken": "HOLD (blocked by hard rule - score 0.7569 >= SELL_CEILING 0.5; LLM not consulted)",
-    "score": 0.7569,
-    "score_label": "watch",
     "llm_reasoning": null,
     "llm_provider_used": null,
     "llm_attempts": []
