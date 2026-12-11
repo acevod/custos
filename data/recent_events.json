@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "eval_KO_20261211T095517236582",
+    "timestamp": "2026-12-11T09:55:17.236582+00:00",
+    "type": "sell_hold_evaluation",
+    "instrument": "KO",
+    "action_taken": "HOLD (warming up - only 3/4 components available, need 4)",
+    "score": 0.7784,
+    "score_label": "warming_up",
+    "llm_reasoning": null,
+    "llm_provider_used": null,
+    "llm_attempts": []
+  },
+  {
     "event_id": "eval_PYPL_20261210T190331043859",
     "timestamp": "2026-12-10T19:03:31.043859+00:00",
     "type": "sell_hold_evaluation",
@@ -223,18 +235,6 @@
     "action_taken": "SKIPPED (market data unavailable - fetch status: error)",
     "score": null,
     "score_label": "unknown",
-    "llm_reasoning": null,
-    "llm_provider_used": null,
-    "llm_attempts": []
-  },
-  {
-    "event_id": "eval_KO_20261205T051327948679",
-    "timestamp": "2026-12-05T05:13:27.948679+00:00",
-    "type": "sell_hold_evaluation",
-    "instrument": "KO",
-    "action_taken": "HOLD (blocked by hard rule - score 0.7618 >= SELL_CEILING 0.5; LLM not consulted)",
-    "score": 0.7618,
-    "score_label": "watch",
     "llm_reasoning": null,
     "llm_provider_used": null,
     "llm_attempts": []
